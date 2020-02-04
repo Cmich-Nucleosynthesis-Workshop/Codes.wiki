@@ -13,7 +13,9 @@ The wiki is meant as a way to post pieces of code, and perhaps more importantly,
 
 **Things you will need for the workshop** 
 
-* You need to install docker in order to run the software code. Follow the instructions at [https://github.com/mbradle/docker_single_zone](https://github.com/mbradle/docker_single_zone)
+* You need to install docker in order to run the software code. 
+
+* Then follow the instructions at [https://github.com/mbradle/docker_single_zone](https://github.com/mbradle/docker_single_zone)
 
 * Once you run the code you can check the output in PWD/work/output. The output can be analyzed with the wnutils routines: [http://wnutils.readthedocs.io](http://wnutils.readthedocs.io)
 
