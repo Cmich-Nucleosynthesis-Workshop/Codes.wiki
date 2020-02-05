@@ -1,3 +1,5 @@
+# Nucleosynthesis workshop @ CMU
+
 Welcome to the wiki for the short workshop on nuclear astrophysics codes for nucleosynthesis calculations!
 
 
@@ -6,7 +8,7 @@ Welcome to the wiki for the short workshop on nuclear astrophysics codes for nuc
 The workshop date is Friday 02/07/2020, starting at 9 am. Schedule and other details will be added soon.
 
 
-**Purpose of this wiki**
+## **Purpose of this wiki**
 
 The wiki is meant as a way to post pieces of code, and perhaps more importantly, to communicate results from calculations, e.g. plots, movies, flow diagrams, etc.
 
