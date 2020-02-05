@@ -11,7 +11,7 @@ The workshop date is Friday 02/07/2020, starting at 9 am. Schedule and other det
 The wiki is meant as a way to post pieces of code, and perhaps more importantly, to communicate results from calculations, e.g. plots, movies, flow diagrams, etc.
 
 
-**Things you will need for the workshop** 
+**Things you will need for the workshop. Try this before you come to the workshop on Friday!** 
 
 * You need to install **docker** in order to run the software code.
 You can find docker from https://www.docker.com/get-started, you will need to sign-up and then download and install it by following the instructions. 
