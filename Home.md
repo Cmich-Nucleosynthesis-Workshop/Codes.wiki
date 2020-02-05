@@ -26,4 +26,4 @@ One of the things you will be instructed to do at the link above is to download 
 * Once you run the code you can check the output in PWD/work/output. The output can be analyzed with the wnutils routines: [http://wnutils.readthedocs.io](http://wnutils.readthedocs.io)
 
 
-
+**Post any questions or issues in the [discussion board here](https://github.com/orgs/Cmich-Nucleosynthesis-Workshop/teams/students)**
