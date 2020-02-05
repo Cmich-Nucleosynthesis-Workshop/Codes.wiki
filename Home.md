@@ -14,10 +14,9 @@ The wiki is meant as a way to post pieces of code, and perhaps more importantly,
 **Things you will need for the workshop** 
 
 * You need to install **docker** in order to run the software code.
-
 You can find docker from https://www.docker.com/get-started, you will need to sign-up and then download and install it by following the instructions. 
 
-Alternatively, you can also use the link at runnable: [https://runnable.com/docker/getting-started/](https://runnable.com/docker/getting-started/) and follow the instructions there.
+Alternatively, you can also use the link at runnable: [https://runnable.com/docker/getting-started/](https://runnable.com/docker/getting-started/) and follow the instructions there for your operating system. 
 
 * Then follow the instructions at [https://github.com/mbradle/docker_single_zone](https://github.com/mbradle/docker_single_zone) to **run a simple calculation**
 
