@@ -25,7 +25,7 @@ Alternatively, you can also use the link at runnable: [https://runnable.com/dock
 One of the things you will be instructed to do at the link above is to download the data appropriate for webnucleo calculations. Some more detailed instructions about how to manipulate the downloaded data are included in the following link
 [https://hub.docker.com/r/webnucleo/data_download](https://hub.docker.com/r/webnucleo/data_download). (If you are a beginner **you don't need to worry about this link right away**. Following the instructions of the bullet above will suffice. I just include this here for reference).
 
-* Once you run the code you can check the output,t in PWD/work/output. The output can be analyzed with the wnutils routines: [http://wnutils.readthedocs.io](http://wnutils.readthedocs.io)
+* Once you run the code you can check the output,t in PWD/work/output. The output can be analyzed with the wnutils routines: [http://wnutils.readthedocs.io](http://wnutils.readthedocs.io). Have Wnutils installed in your local machine as well. This website have the instruction tutorials on how to install wnutils.
 
 
 **Post any questions or issues in the [discussion board here](https://github.com/orgs/Cmich-Nucleosynthesis-Workshop/teams/students)**
