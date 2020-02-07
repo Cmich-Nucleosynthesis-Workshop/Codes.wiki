@@ -1,6 +1,6 @@
 For the r-process calculations, following parameters are needed to be used in the run.rsp \
 
---t9_0 10 1. \
+--t9_0 10 \
 --rho_0 1.e6 \
 --tau 0.1 \
 --network_xml /input_directory/data_pub/my_net.xml \
