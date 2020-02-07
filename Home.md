@@ -28,9 +28,14 @@ Alternatively, you can also use the link at runnable: [https://runnable.com/dock
 
 **NOTE for some linux Ubuntu users: **
 
-The `docker`commands might need to be changed to `sudo docker`. For example: 
+The `docker`commands might need to be changed to `sudo docker`. 
+
+For example: 
+
 `docker build -t single_zone .`
+
 might need to be changed to
+
 `sudo docker build -t single_zone .`
 
 One of the things you will be instructed to do at the link above is to download the data appropriate for webnucleo calculations. Some more detailed instructions about how to manipulate the downloaded data are included in the following link
