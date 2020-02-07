@@ -26,6 +26,13 @@ Alternatively, you can also use the link at runnable: [https://runnable.com/dock
 
 * Once docker is installed, follow the instructions at [https://github.com/mbradle/docker_single_zone](https://github.com/mbradle/docker_single_zone) to **run a simple calculation**
 
+**NOTE for some linux Ubuntu users: **
+
+The command 
+`docker build -t single_zone .`
+might need to be changed to
+`sudo docker build -t single_zone .`
+
 One of the things you will be instructed to do at the link above is to download the data appropriate for webnucleo calculations. Some more detailed instructions about how to manipulate the downloaded data are included in the following link
 [https://hub.docker.com/r/webnucleo/data_download](https://hub.docker.com/r/webnucleo/data_download). (If you are a beginner **you don't need to worry about this link right away**. Following the instructions of the bullet above will suffice. I just include this here for reference).
 
