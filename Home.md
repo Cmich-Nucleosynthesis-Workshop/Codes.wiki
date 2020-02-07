@@ -28,7 +28,7 @@ Alternatively, you can also use the link at runnable: [https://runnable.com/dock
 
 **NOTE for some linux Ubuntu users: **
 
-The command 
+The `docker`commands might need to be changed to `sudo docker`. For example: 
 `docker build -t single_zone .`
 might need to be changed to
 `sudo docker build -t single_zone .`
