@@ -1,4 +1,4 @@
-For the r-process calculations, following parameters are needed to be used in the run.rsp \
+For the r-process calculations, the following parameters need to be used in the run.rsp file\
 
 --t9_0 10 \
 --rho_0 1.e6 \
@@ -13,4 +13,4 @@ For the r-process calculations, following parameters are needed to be used in th
 --xml_steps 2 \
 
 
-Here, t9_0 is in Gk, rho is in gm/cc, initial condition abundance is hydrogen 70% and neutron 30%, tend refers to time scale which is in second
+Here, t9_0 is in GK; rho is in gm/cc, initial condition abundance is hydrogen 70% and neutron 30%, tend refers to the time scale which is in seconds.
