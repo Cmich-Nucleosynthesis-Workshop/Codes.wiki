@@ -2,7 +2,7 @@ In directory /work/input there is a file with the data we downloaded. That is th
 
 The format if the file is <tag>datum</tag>
 
-The tags are nested according to a "schema" that goes like this:
+The tags are nested according to a "schema" (for more information on the xml input, see the technical report "XML Input to libnucnet" at the libnucnet [Home page](https://sourceforge.net/p/libnucnet/home/Home/)) that goes like this:
 
 ***
 
