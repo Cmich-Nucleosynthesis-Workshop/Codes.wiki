@@ -1,0 +1,131 @@
+docker run -it -v /Users/neerajan/Desktop/NucleoSynthesis/docker_single_zone/work/input:/input_directory -v /Users/neerajan/Desktop/NucleoSynthesis/docker_single_zone/work/output:/output_directory -e VAR="--help" single_zone 
+
+
+
+docker run -it -v /Users/neerajan/Desktop/NucleoSynthesis/docker_single_zone/work/input:/input_directory -v /Users/neerajan/Desktop/NucleoSynthesis/docker_single_zone/work/output:/output_directory -e VAR="--program_options all" single_zone
+All Allowed Options:
+
+
+Help Options:
+  --help                              print out usage statement and exit
+                                      
+  --example                           print out example usage and exit
+                                      
+  --response-file arg                 can be specified with '@name', too
+                                      
+  --program_options arg               print out list of program options (help, 
+                                      hydro, matrix_modifier, network_data, 
+                                      network_evolver, network_limiter, 
+                                      network_time, nse_corrector, outputter, 
+                                      properties_updater, rate_modifier, 
+                                      rate_registerer, screener, step_printer, 
+                                      time_adjuster, zone_data, or all) and 
+                                      exit
+
+
+Hydro options:
+  --nse arg (=false)                  Set initial abundances to NSE
+  --t9_0 arg (=10.)                   Initial temperature (in 10^9 K)
+  --rho_0 arg (=1.e8)                 Initial density (in g/cc)
+  --tau arg (=inf)                    Density e-folding timescale (s)
+
+
+Matrix modifications options:
+
+
+Network data Options:
+  --network_xml arg                   Input network data xml file
+  --extra_nuc_xml arg                 Extra input nuclide data xml file(s)
+  --extra_reac_xml arg                Extra input reaction data xml file(s)
+  --validate arg (=false)             Validate the XML
+  --nuc_xpath arg                     XPath to select nuclei (default: all 
+                                      nuclides)
+  --reac_xpath arg                    XPath to select reactions (default: all 
+                                      reactions)
+
+
+Evolver Options:
+  --solver arg (=Arrow)               Solver type
+  --arrow_width arg (=3)              Arrow solver width
+  --safe_factor arg (=1)              Safe evolver factor
+  --iterative_t9 arg (=2)             Iterative solver t9
+  --iterative_solver arg (=gmres)     Iterative solver type (supply "" to not 
+                                      use iterative solver)
+  --abundance_check arg (=1.e-4)      Tolerance for mass fraction check
+                                      
+  --converge arg (=initial residual)  Convergence method ("initial residual" or
+                                      "rhs").
+                                      
+  --iterative_debug arg (=false)      Iterative solver debug
+  --iterative_abs_tol arg (=0.)       Iterative solver absolute tolerance
+  --iterative_rel_tol arg (=1.e-16)   Iterative solver relative tolerance
+  --iterative_max_it arg (=100)       Iterative solver maximum iterations
+  --ilu delta arg (=50)               Delta for ilu preconditioner
+                                      
+  --ilu drop tolerance arg (=0.)      Drop tolerance for ilu preconditioner
+                                      
+
+
+Network limiter options:
+  --limit_abunds arg (=1.e-25)        Limiting abundances threshold
+  --small_abunds arg (=1.e-50)        Small abundances threshold (to zero out)
+  --small_rates arg (=1.e-25)         Small rates threshold
+
+
+Network time Options:
+  --time arg (=0.)                    Initial time (seconds)
+  --dt arg (=1.e-15)                  Initial time step (seconds)
+  --tend arg (=1.e6)                  Duration of calculation (seconds)
+
+
+NSE Corrector Options:
+  --nse_corr arg (=false)             Use nse corrector
+
+
+Outputter options:
+
+  Xml options:
+  --xml_steps arg (=20)               Frequency of output to xml file.
+  --output_xml arg                    Name of output xml file
+  --xml_format arg (=%.15e)           Format for xml mass fractions
+  --new_output arg (=true)            Use new output libnucnet
+  --every_step arg (=false)           Set to write xml file every time dump
+
+
+Properties updater options:
+
+
+Rate modifications options:
+  --rate_mod arg                      Rate modifier triplet (enter as 
+                                      {nuc_xpath; reac_xpath; factor})
+
+
+Rates registerer options:
+
+
+Screener Options:
+  --screening arg (=false)            Use screening
+
+
+Step printer options:
+  --print_steps arg (=20)             Frequency of output to screen.
+  --printout arg (=true)              Print to screen.
+  --y_min_print arg (=1.e-25)         Minimum abundance to printout.
+
+
+Timestep adjuster options:
+  --reg_t arg (=0.15)                 Regulator for timestep increase
+  --reg_y arg (=0.15)                 Regulator for timestep abundance change
+  --y_min arg (=1.e-10)               Minimum abundance for timestep abundance 
+                                      change
+  --dt_max arg                        Maximum timestep allowed
+
+
+Zone data Options:
+  --zone_xml arg                      Input zone xml file
+  --zone_xpath arg                    XPath to select zones (default: all 
+                                      zones)
+  --init_mass_frac arg                Initial species mass fraction (enter as 
+                                      doublet {name; mass fraction})
+  --munuekT arg (=-inf)               Electron neutrino chemical potential / kT
+
